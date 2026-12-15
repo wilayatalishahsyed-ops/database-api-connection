@@ -9,7 +9,13 @@ from .config import get_settings
 
 @lru_cache
 def get_engine() -> Engine:
-    return create_engine(get_settings().database_url)
+    database_url = get_settings().database_url
+    connect_args = (
+        {"connect_timeout": 5}
+        if database_url.startswith(("postgresql://", "postgresql+psycopg://"))
+        else {}
+    )
+    return create_engine(database_url, connect_args=connect_args)
 
 
 def get_session() -> Generator[Session]:
