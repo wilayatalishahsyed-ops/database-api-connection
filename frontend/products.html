@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#166534">
+    <title>Noor Foods | Products</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" defer></script>
+</head>
+<body data-page="products">
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="index.html">Noor Foods<span>.</span></a>
+            <p class="nav-label">Main menu</p>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Dashboard</a>
+                <a class="active" href="products.html">Products</a>
+                <a href="categories.html">Categories</a>
+                <a href="suppliers.html">Suppliers</a>
+                <a href="orders.html">Orders</a>
+            </nav>
+            <div class="sidebar-note">
+                <strong>Noor Foods</strong>
+                <span>Store administration</span>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">Inventory management</p>
+                    <h1>Products</h1>
+                </div>
+                <button class="button button-primary" id="create-product" disabled>+ Add product</button>
+            </header>
+            <div id="app-content" aria-live="polite">
+                <p class="loading">Loading products…</p>
+            </div>
+            <footer>© 2026 Noor Foods. All rights reserved.</footer>
+        </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
